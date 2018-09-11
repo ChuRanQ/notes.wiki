@@ -1,1 +1,8 @@
-121212
+   数据库存储引擎是数据库底层软件组织，数据库管理系统使用数据引擎进行创建、查询、更新和删除数据。不同的存储引擎提供不同的存储机制、索引技巧、锁定水平等功能。
+
+| Feature | MyISAM| Memory | InnoDB | Archive |
+| - | - | - | - | - |
+| B-tree indexes | Yes | Yes | Yes | No |
+| Backup/point-in-time recovery | Yes | Yes | Yes | Yes |
+| Cluster database support | No | No | No | No |
+| Clustered indexes | No | No | Yes | No |
