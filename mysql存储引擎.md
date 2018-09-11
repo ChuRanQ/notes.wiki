@@ -20,7 +20,13 @@
 | Replication support | Yes | Limited (note 8) | Yes | Yes |
 | Storage limits | 256TB | RAM | 64TB | None |
 | Transactions | No | No | Yes | No |
-		
+
+### 数据库事务
+* 读未提交（read-uncommitted），可能出现脏读。
+* 不可重复读（read-committed），不可重复读。（MVCC）
+* 可重复读（repeatable-read），可能出现幻读。（MVCC）
+* 串行化（serializable）
+
 
 		
 
