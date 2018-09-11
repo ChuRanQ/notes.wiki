@@ -6,3 +6,22 @@
 | Backup/point-in-time recovery | Yes | Yes | Yes | Yes |
 | Cluster database support | No | No | No | No |
 | Clustered indexes | No | No | Yes | No |
+| Compressed data | Yes | No | Yes | Yes |
+| Data caches | No | N/A | Yes | No |
+| Encrypted data | Yes | Yes | Yes | Yes |
+| Foreign key support | No | No | Yes | No |
+| Full-text search indexes | Yes | No | Yes | No |
+| Geospatial data type support | Yes | No | Yes | Yes |
+| Geospatial indexing support | Yes | No | Yes | No |
+| Hash indexes | No | Yes | No | No |
+| Index caches | Yes | N/A | Yes | No |	
+| Locking granularity | Table | Table | Row | Row |
+| MVCC | No | No | Yes | No |
+| Replication support | Yes | Limited (note 8) | Yes | Yes |
+| Storage limits | 256TB | RAM | 64TB | None |
+| Transactions | No | No | Yes | No |
+		
+
+		
+
+		
